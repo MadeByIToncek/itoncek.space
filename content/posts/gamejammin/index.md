@@ -48,17 +48,7 @@ This was harder than I imagined. On the previous jam that I participated in, I g
 
 We moved back into S7 and got to brainstorming. Mountains have tops! You can be thrown overboard on a ship? Maybe something with some clothes? What about computer windows? That could work...
 
-{{< rawhtml >}} 
-<figure class="ma0 w-75">
-  <video width=100% controls>
-    <source src="/posts/gamejammin/images/first_demo.webm" type="video/webm">
-    Your browser does not support the video tag.  
-  </video>
-  <figcaption>
-    <p>First demo of the "window mechanic"</p>
-  </figcaption>
-</figure>
-{{< /rawhtml >}}
+<iframe title="First WindowWizard demo" width="100%" height="563px" src="https://video.itoncek.space/videos/embed/pY5XX2hr6pbT9ZLqmMXXuv" style="border: 0px;" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
 
 Okay, that works out pretty well. Could we make a puzzle platformer with that? *And that is the origin of the Window Wizard concept*.
 
@@ -77,31 +67,11 @@ The mechanic is simple, you have three windows, obstacles are visible only in sa
 
 The first order of business was to make *something* that worked. In the first 6 hours, we managed to make *something* that *mostly* worked.
 
-{{< rawhtml >}} 
-<figure class="ma0 w-75">
-  <video width=100% controls>
-    <source src="/posts/gamejammin/images/first_night_snapshot.webm" type="video/webm">
-    Your browser does not support the video tag.  
-  </video>
-  <figcaption>
-    <p>Last commit of the <i>"first day"</i>. The level is currently unfinishable, <b><i>but</i></b> it works!</p>
-  </figcaption>
-</figure>
-{{< /rawhtml >}}
+<iframe title="First-night's snapshot" width="100%" height="563px" src="https://video.itoncek.space/videos/embed/gvN4Ay63uhWzzVgqdLSxC2" style="border: 0px;" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
 
 This is what we have woken up (me personally at 11:00) on the second day to. The second day is *the boring one*. We had polished the rendering engine, @bohemic_boy did his magic on the graphics and level design and at the end of the second day, we had something technically publishable.
 
-{{< rawhtml >}} 
-<figure class="ma0 w-75">
-  <video width=100% controls>
-    <source src="/posts/gamejammin/images/second_night_snapshot.webm" type="video/webm">
-    Your browser does not support the video tag.  
-  </video>
-  <figcaption>
-    <p>Last commit of the <i>"second day"</i>. This game actually works <b>and</b> is fun to play, buuut...</p>
-  </figcaption>
-</figure>
-{{< /rawhtml >}}
+<iframe title="Second-night's snapshot" width="100%" height="563px" src="https://video.itoncek.space/videos/embed/sTorcbC5eeeHLKwXSZ9fuW" style="border: 0px;" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
 
 # The dreaded overlap issue
 
@@ -121,17 +91,7 @@ Looking back, I feel incredibly stupid for not thinking of this solution earlier
 
 That night, I went to bed excited for the last day. This time, I woke up around 10:00, and once I arrived at MS, I immediately started working on this change. It took almost exactly 90 minutes to implement this idea, and once I did, *without touching the levels*, I started the game and got greeted with this.
 
-{{< rawhtml >}} 
-<figure class="ma0 w-75">
-  <video width=100% controls>
-    <source src="/posts/gamejammin/images/solution_to_all_our_problems.webm" type="video/webm">
-    Your browser does not support the video tag.  
-  </video>
-  <figcaption>
-    <p>What? It works? Uuuu that looks soo coool!</p>
-  </figcaption>
-</figure>
-{{< /rawhtml >}}
+<iframe title="Solution to all our problems" width="100%" height="563px" src="https://video.itoncek.space/videos/embed/9N6U4bYypNVGH16cFNj5PH" style="border: 0px;" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
 
 I think I can describe the feeling I got when I first saw it working, only using my pull request, where I merged this feature into the main branch.
 
@@ -142,7 +102,7 @@ I think I can describe the feeling I got when I first saw it working, only using
   class="ma0 w-75"
 >}}
 
-Other than this, the last day was dedicated to level design and polishing. In total, this game contains five levels, slowly ramping up in difficulty. We've managed to get some tester feedback and generally polished everything we could think about.
+Other than this, the last day was dedicated to level design and polishing. In total, this game contains five* levels, slowly ramping up in difficulty. We've managed to get some tester feedback and generally polished everything we could think about.
 
 Lastly, I've designed a cover and an icon and shipped it off to [itch.io](https://itoncek.itch.io/window-wizard).
 
@@ -198,8 +158,4 @@ It has been almost two months. I still can't believe that we managed to pull tha
 
 Thank you to all the members of the team (@madlain, @equist, @bohemic_boy), to all the testers who played our game (either in person or online) and thank **you** for reading this post.
 
-{{< rawhtml >}} 
-<p align="right">
-- Toncek
-</p>
-{{< /rawhtml >}}
+<p align="right">- Toncek</p>
