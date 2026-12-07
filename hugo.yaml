@@ -76,10 +76,14 @@ menu:
       name: tags
       url: /tags/
       weight: 20
+    - identifier: gamejams
+      name: gamejams
+      url: /jams/
+      weight: 30
     - identifier: about
       name: about
       url: /about/
-      weight: 30
+      weight: 40
 
 markup:
   goldmark:

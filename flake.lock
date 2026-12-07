@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1788752844,
-        "narHash": "sha256-VaWGJ6+cIYN2erfSecbRV+4ljI185Ty2wUrXyvQbgOw=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "dc5d91f840324650bac8c379428c7037a416959a",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
@@ -19,11 +19,11 @@
     "papermod-theme": {
       "flake": false,
       "locked": {
-        "lastModified": 1785693552,
-        "narHash": "sha256-KMnp97r0EDF7R47LpeSBkEyo+Ls6KO73esK/S8TurIo=",
+        "lastModified": 1792909431,
+        "narHash": "sha256-pDaXyQ4uz8110Xr1oTkoTR7C395GARZcZOQX633wGM0=",
         "owner": "adityatelange",
         "repo": "hugo-PaperMod",
-        "rev": "d3768854d00ad003b0a8dbdba254ce9224377a01",
+        "rev": "118119693d8b5ac211b939775678310973bcb232",
         "type": "github"
       },
       "original": {
