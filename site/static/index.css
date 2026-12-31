@@ -1,0 +1,53 @@
+body {
+    background-color: #06101f;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    aspect-ratio: 5/8;
+    max-height: 80svh;
+    max-width: 80svw;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.pfp {
+    max-height: 80%;
+    max-width: 80%;
+}
+
+.title {
+    font-family: 'Minecraft';
+    color: white;
+    font-weight: 400;
+    font-size: 120pt;
+    margin: 0;
+}
+
+.social {
+    display: block;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 1em;
+}
+
+.social-link {
+    display: block;
+    padding: .5em;
+}
+
+
+.posts {
+    font-family: 'Minecraft';
+    color: white;
+    font-weight: 400;
+    font-size: 48pt;
+    margin: 0;
+}
