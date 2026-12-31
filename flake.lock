@@ -1,12 +1,51 @@
 {
   "nodes": {
+    "flake-utils": {
+      "inputs": {
+        "systems": "systems"
+      },
+      "locked": {
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "itoncekpkgs": {
+      "inputs": {
+        "flake-utils": "flake-utils",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798759130,
+        "narHash": "sha256-JOaC+5L85o3raRMQiFQaBvQWYB+nLFCQXSggyl2+ZDI=",
+        "ref": "refs/heads/main",
+        "rev": "a3e59b3a2aa4a476e19ff5ad4fb1af51871ed03e",
+        "revCount": 15,
+        "type": "git",
+        "url": "https://codeberg.org/itoncek/nix-repo"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/itoncek/nix-repo"
+      }
+    },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1798585937,
+        "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
         "type": "github"
       },
       "original": {
@@ -16,26 +55,25 @@
         "type": "github"
       }
     },
-    "papermod-theme": {
-      "flake": false,
+    "root": {
+      "inputs": {
+        "itoncekpkgs": "itoncekpkgs",
+        "nixpkgs": "nixpkgs"
+      }
+    },
+    "systems": {
       "locked": {
-        "lastModified": 1792909431,
-        "narHash": "sha256-pDaXyQ4uz8110Xr1oTkoTR7C395GARZcZOQX633wGM0=",
-        "owner": "adityatelange",
-        "repo": "hugo-PaperMod",
-        "rev": "118119693d8b5ac211b939775678310973bcb232",
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
         "type": "github"
       },
       "original": {
-        "owner": "adityatelange",
-        "repo": "hugo-PaperMod",
+        "owner": "nix-systems",
+        "repo": "default",
         "type": "github"
-      }
-    },
-    "root": {
-      "inputs": {
-        "nixpkgs": "nixpkgs",
-        "papermod-theme": "papermod-theme"
       }
     }
   },
